@@ -1,0 +1,176 @@
+/* Main container styling */
+.add-flight-container {
+  background: #fff;
+  padding: 45px 40px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(102, 126, 234, 0.15);
+  margin: 50px auto;
+  max-width: 850px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: box-shadow 0.4s ease, transform 0.3s ease;
+  will-change: transform;
+}
+
+.add-flight-container:hover {
+  box-shadow: 0 28px 60px rgba(102, 126, 234, 0.3);
+  transform: translateY(-6px);
+}
+
+/* Heading */
+.add-flight-container h2 {
+  text-align: center;
+  margin-bottom: 38px;
+  font-size: 2.2rem;
+  color: #2c2c2c;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+/* Grid layout for form */
+.add-flight-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 26px;
+}
+
+/* Inputs & selects styling */
+.add-flight-form input,
+.add-flight-form select {
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 2px solid #e1e4f2;
+  font-size: 1.05rem;
+  transition: border-color 0.35s ease, box-shadow 0.35s ease;
+  box-shadow: inset 0 1px 6px rgba(0, 0, 0, 0.03);
+  background-color: #fafaff;
+  color: #3a3a3a;
+  font-weight: 500;
+  outline-offset: 2px;
+}
+
+.add-flight-form input::placeholder {
+  color: #9a9a9a;
+  font-weight: 400;
+}
+
+.add-flight-form input:focus,
+.add-flight-form select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 12px rgba(102, 126, 234, 0.5);
+  background-color: #fff;
+  outline: none;
+}
+
+/* Button styling - spans full width */
+.add-flight-form .btn-primary {
+  grid-column: 1 / -1;
+  padding: 16px 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: background 0.35s ease, box-shadow 0.35s ease, transform 0.2s ease;
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+  letter-spacing: 1.05px;
+  user-select: none;
+  will-change: transform;
+}
+
+.add-flight-form .btn-primary:hover:not(:disabled) {
+  background: linear-gradient(90deg, #5a6ad4, #653b91);
+  box-shadow: 0 12px 35px rgba(101, 91, 145, 0.45);
+  transform: translateY(-3px);
+}
+
+.add-flight-form .btn-primary:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.add-flight-form .btn-primary:disabled {
+  cursor: not-allowed;
+  background: #a0a0c0;
+  box-shadow: none;
+  color: #ddd;
+}
+
+/* Success message */
+.success-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #2e7d32;
+  background-color: #e6f4ea;
+  border: 1.5px solid #81c784;
+  padding: 1rem 1.3rem;
+  margin-bottom: 1.4rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  animation: fadeIn 0.4s ease-in;
+  user-select: none;
+}
+
+.success-message::before {
+  content: '✔';
+  font-weight: 900;
+  font-size: 1.3rem;
+  color: #2e7d32;
+}
+
+/* Error message */
+.error-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #c62828;
+  background-color: #fdecea;
+  border: 1.5px solid #f44336;
+  border-radius: 10px;
+  padding: 1rem 1.3rem;
+  margin-bottom: 1.4rem;
+  font-weight: 600;
+  font-size: 1rem;
+  animation: fadeIn 0.4s ease-in;
+  user-select: none;
+}
+
+.error-message::before {
+  content: '⚠';
+  font-weight: 900;
+  font-size: 1.3rem;
+  color: #c62828;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .add-flight-container {
+    padding: 30px 25px;
+  }
+
+  .add-flight-container h2 {
+    font-size: 1.6rem;
+  }
+
+  .add-flight-form {
+    gap: 18px;
+  }
+}

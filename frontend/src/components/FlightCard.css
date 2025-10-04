@@ -1,0 +1,59 @@
+.flight-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+.card-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.airline-info {
+    flex-basis: 20%;
+    align-items: flex-start;
+}
+
+.airline-info h3 {
+    margin: 0;
+    color: #333;
+}
+
+.airline-info p {
+    margin: 0;
+    color: #777;
+    font-size: 0.9em;
+}
+
+.route-info {
+    flex-basis: 50%;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+
+.time-location {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.time { font-weight: bold; font-size: 1.2em; }
+.location { color: #555; }
+.arrow { font-size: 1.5em; color: #999; }
+
+.price-info {
+    flex-basis: 20%;
+    align-items: flex-end;
+}
+
+.price-info h2 { margin: 0 0 10px 0; }
+.btn-book { padding: 10px 15px; background-color: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; }
+.btn-book:hover { background-color: #0056b3; }
