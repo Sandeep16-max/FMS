@@ -63,7 +63,7 @@ const SearchResultsPage = () => {
                                 <h3>{flight.airline} - {flight.flightNumber}</h3>
                                 <p><strong>{flight.origin} &rarr; {flight.destination}</strong></p>
                                 <p><strong>Departure:</strong> {new Date(flight.departureTime).toLocaleString()}</p>
-                                <p><strong>Price:</strong> ${flight.price}</p>
+                                <p><strong>Price:</strong> Rs{flight.price}</p>
                                 <p><strong>Seats Available:</strong> {flight.availableSeats}</p>
                             </div>
                             <div className="flight-actions">
